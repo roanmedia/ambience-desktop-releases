@@ -6,12 +6,12 @@ Animated wallpapers for Windows with multi-monitor support and customizable desk
 
 [Latest Windows release](https://github.com/roanmedia/ambience-desktop-releases/releases/latest)
 
-Download the Windows x64 ZIP from the release assets, extract it to a writable folder, and start `AmbienceDesktop.exe`. Releases are published after automated Windows builds and tests. The first public download will appear once publication is configured.
+Download the Windows x64 ZIP from the release assets, extract it to a writable folder, and start `AmbienceDesktop.exe`. Releases are published after automated Windows builds and tests.
 
 ## Features
 
-- Individual, synchronized and panoramic multi-monitor wallpapers
-- Seven animated scenes, including Ocean World, DNA and Repair Bot
+- Individual, synchronized and panoramic multi-monitor wallpapers; Cyber Ops provides separate console layouts on each screen
+- Animated scenes including Ocean World, DNA, Repair Bot, Night Shift and Cyber Ops
 - Freely positionable clock, date and weather widgets
 - Performance-saving options for covered screens
 - In-app update checks and user-confirmed installation
